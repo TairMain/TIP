@@ -1,0 +1,10 @@
+build/
+*.exe
+*.obj
+*.o
+.vs/
+.cache/
+compile_commands.json
+build*/
+dist/
+__pycache__/
