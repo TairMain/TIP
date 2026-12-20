@@ -1,0 +1,4 @@
+SELECT name, avg(grade) FROM examples/students.csv GROUP BY name;
+SELECT * FROM examples/students.csv WHERE grade >= 4 ORDER BY grade DESC;
+SELECT count(*) FROM examples/students.csv;
+SELECT name FROM examples/students.csv ORDER BY name ASC LIMIT 2 OFFSET 1;

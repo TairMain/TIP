@@ -1,0 +1,12 @@
+sqlcsv 1.1.0 — генератор отчётов
+Распакуйте ZIP целиком и откройте терминал в папке с examples.
+Windows PowerShell — .\sqlcsv.exe
+Linux — ./sqlcsv (при необходимости сначала chmod +x sqlcsv)
+
+Введите запрос одной строкой и нажмите Enter
+SELECT name, avg(grade) FROM examples/students.csv GROUP BY name;
+
+Ожидаются Alice 4.000000, Bob 4.500000 и Dream 2.000000.
+Другие запросы лежат в examples/queries.txt. Каждый запрос запускайте отдельно.
+Для своего CSV укажите путь относительно текущей папки и имена колонок.
+Используйте UTF-8, запятые и заголовки в первой строке.

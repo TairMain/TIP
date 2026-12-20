@@ -1,0 +1,37 @@
+SELECT name, avg(grade) FROM examples/students.csv GROUP BY name;
++-------+------------+
+| name  | avg(grade) |
++-------+------------+
+| Alice | 4.000000   |
+| Bob   | 4.500000   |
+| Dream | 2.000000   |
++-------+------------+
+Получено строк: 3
+
+SELECT * FROM examples/students.csv WHERE grade >= 4 ORDER BY grade DESC;
++-------+-------+
+| name  | grade |
++-------+-------+
+| Alice | 5     |
+| Bob   | 5     |
+| Bob   | 4     |
++-------+-------+
+Получено строк: 3
+
+SELECT count(*) FROM examples/students.csv;
++----------+
+| count(*) |
++----------+
+| 5        |
++----------+
+Получено строк: 1
+
+SELECT name FROM examples/students.csv ORDER BY name ASC LIMIT 2 OFFSET 1;
++-------+
+| name  |
++-------+
+| Alice |
+| Bob   |
++-------+
+Получено строк: 2
+

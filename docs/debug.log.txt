@@ -1,0 +1,80 @@
+UpdateCTestConfiguration  from :<project>/build-debug/DartConfiguration.tcl
+Test project <project>/build-debug
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: sqlcsv_tests
+
+1: Test command: <project>/build-debug/tests/test_sqlcsv
+1: Working Directory: <project>/build-debug/tests
+1: Test timeout computed to be: 10000000
+1: test_csv OK
+1: test_query OK
+1: test_engine OK
+1: All tests passed
+1/2 Test #1: sqlcsv_tests .....................   Passed    0.01 sec
+test 2
+    Start 2: acceptance
+
+2: Test command: python3.12 "<project>/tests/run.py" "<project>/build-debug/sqlcsv"
+2: Working Directory: <project>/build-debug/tests
+2: Test timeout computed to be: 90
+2: T01 AC-01 PASS
+2: T02 AC-01 PASS
+2: T03 AC-01 PASS
+2: T04 AC-01 PASS
+2: T05 AC-02 PASS
+2: T06 AC-02 PASS
+2: T07 AC-02 PASS
+2: T08 AC-02 PASS
+2: T09 AC-02 PASS
+2: T10 AC-02 PASS
+2: T11 AC-02 PASS
+2: T12 AC-02 PASS
+2: T13 AC-03 PASS
+2: T14 AC-03 PASS
+2: T15 AC-03 PASS
+2: T16 AC-03 PASS
+2: T17 AC-03 PASS
+2: T18 AC-04 PASS
+2: T19 AC-04 PASS
+2: T20 AC-04 PASS
+2: T21 AC-04 PASS
+2: T22 AC-04 PASS
+2: T23 AC-05 PASS
+2: T24 AC-05 PASS
+2: T25 AC-05 PASS
+2: T26 AC-05 PASS
+2: T27 AC-06 PASS
+2: T28 AC-06 PASS
+2: T29 AC-06 PASS
+2: T30 AC-06 PASS
+2: T31 AC-06 PASS
+2: T32 AC-07 PASS
+2: T33 AC-07 PASS
+2: T34 AC-07 PASS
+2: T35 AC-07 PASS
+2: T36 AC-07 PASS
+2: T37 AC-07 PASS
+2: T38 AC-07 PASS
+2: T39 AC-07 PASS
+2: T40 AC-07 PASS
+2: T41 AC-07 PASS
+2: T42 AC-07 PASS
+2: T43 AC-07 PASS
+2: T44 AC-07 PASS
+2: T45 AC-07 PASS
+2: T46 AC-07 PASS
+2: T47 AC-07 PASS
+2: T48 AC-07 PASS
+2: T49 AC-07 PASS
+2: 49/49 PASS
+2/2 Test #2: acceptance .......................   Passed    0.26 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   0.27 sec
